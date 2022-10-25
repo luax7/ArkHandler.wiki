@@ -9,3 +9,10 @@
 <h1> Commands <h1>
 
 <h3> The heart of the handler, they are triggered by users using the prefix next to a specified command. One advantage of using ArkHandler is that these commands are extremely customizable and cover any demand. </h3>
+
+
+****
+
+<h1> Features </h1>
+
+Features are client listeners. are activated when a predefined condition is triggered inside the client, it serves to create behaviors before they actually happen
